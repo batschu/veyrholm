@@ -5,7 +5,12 @@ follow its inhabitants' troubles into the wilderness, and descend into a fortres
 buried beneath the town. Fight in real time, gather supplies, and make the equipment
 you carry into the next expedition.
 
-**[Download the Windows preview — v0.1.27](https://github.com/batschu/veyrholm/releases/tag/v0.1.27)**
+A new game opens on the river: you travel north on the sailing ship *Mercy* when
+masked raiders board her in the night. The opening teaches the controls as the night
+unfolds, and Act I follows what that night set in motion in the town that takes the
+survivors in.
+
+**[Download the Windows preview — v0.1.28](https://github.com/batschu/veyrholm/releases/tag/v0.1.28)**
 
 ![The road through Veyrholm's snowy houses and market](docs/images/veyrholm-town.png)
 
@@ -70,7 +75,7 @@ paint and charge runes, bind stones, and test enchantments.
 
 ## Play on Windows
 
-For [v0.1.27](https://github.com/batschu/veyrholm/releases/tag/v0.1.27), download
+For [v0.1.28](https://github.com/batschu/veyrholm/releases/tag/v0.1.28), download
 **every ZIP** under **Assets**:
 
 - **Veyrholm-Windows-x86_64.zip** (the game)
