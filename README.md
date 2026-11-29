@@ -10,7 +10,7 @@ masked raiders board her in the night. The opening teaches the controls as the n
 unfolds, and Act I follows what that night set in motion in the town that takes the
 survivors in.
 
-**[Download the Windows preview — v0.1.28](https://github.com/batschu/veyrholm/releases/tag/v0.1.28)**
+**[Download the Windows preview — v0.1.30](https://github.com/batschu/veyrholm/releases/tag/v0.1.30)**
 
 ![The road through Veyrholm's snowy houses and market](docs/images/veyrholm-town.png)
 
@@ -75,7 +75,7 @@ paint and charge runes, bind stones, and test enchantments.
 
 ## Play on Windows
 
-For [v0.1.28](https://github.com/batschu/veyrholm/releases/tag/v0.1.28), download
+For [v0.1.30](https://github.com/batschu/veyrholm/releases/tag/v0.1.30), download
 **every ZIP** under **Assets**:
 
 - **Veyrholm-Windows-x86_64.zip** (the game)
